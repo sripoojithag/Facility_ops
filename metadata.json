@@ -1,0 +1,6 @@
+{
+  "name": "Agentic FacilityOps AI Platform",
+  "description": "Milestone 1 Energy Intelligence and Monitoring platform powered by a Python 3.10 + SQLite backend and Kaggle ASHRAE smart-building datasets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
